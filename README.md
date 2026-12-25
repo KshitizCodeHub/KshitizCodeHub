@@ -14,7 +14,7 @@ Focused on deterministic control flow, strict schema validation (**Pydantic**), 
 | **[Architect_AI](https://github.com/KshitizCodeHub/Architect_AI)** | Multi-agent code generator (Planner → Architect → Coder) with persistent graph state ([Live App](https://architect-ai.streamlit.app/)) | `LangGraph` `Groq` `Python` `Streamlit` |
 | **[Smart_Resume_Screener](https://github.com/KshitizCodeHub/Smart_Resume_Screener)** | Async candidate parsing and semantic scoring API with structured outputs | `FastAPI` `LangChain` `Gemini` `MongoDB` `Pydantic` |
 | **[Clara-AI](https://github.com/KshitizCodeHub/Clara-AI)** | Automated voice-agent config pipeline turning call transcripts into versioned agent specs | `FastAPI` `Docker` `n8n` `Retell AI` |
-| **[HireEdge_AI](https://github.com/KshitizCodeHub/HireEdge_AI)** | End-to-end career intelligence and resume analysis workflow | `Python` `Gemini` `Streamlit` |
+| **[HireEdge_AI](https://github.com/KshitizCodeHub/HireEdge_AI)** | End-to-end career intelligence and resume analysis workflow ([Live App](https://hire-edge-ai.streamlit.app/)) | `Python` `Gemini` `Streamlit` |
 
 ---
 
