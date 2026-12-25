@@ -1,4 +1,4 @@
-### Hi, I'm Kshitiz Srivastava
+![Kshitiz Srivastava](./assets/banner.svg)
 
 AI Engineer building stateful agentic workflows (**LangGraph**), production RAG pipelines, and async Python backends.  
 Focused on deterministic control flow, strict schema validation (**Pydantic**), and honest engineering iteration.
