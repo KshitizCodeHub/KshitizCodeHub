@@ -3,7 +3,7 @@
 AI Engineer building stateful agentic workflows (**LangGraph**), production RAG pipelines, and async Python backends.  
 Focused on deterministic control flow, strict schema validation (**Pydantic**), and honest engineering iteration.
 
-[LinkedIn](https://www.linkedin.com/in/kshitizsrivastava2003/) · [Email / Contact via LinkedIn](https://www.linkedin.com/in/kshitizsrivastava2003/)
+[LinkedIn](https://www.linkedin.com/in/kshitizsrivastava2003/) · [LangGraph Certificate](https://academy.langchain.com/certificates/ih3zkzdfnn) · [Repositories](https://github.com/KshitizCodeHub?tab=repositories)
 
 ---
 
@@ -18,10 +18,11 @@ Focused on deterministic control flow, strict schema validation (**Pydantic**), 
 
 ---
 
-#### Certifications & Technical Focus
+#### Engineering Principles & Credentials
 
-- **LangChain** — [Introduction to LangGraph (Python)](https://academy.langchain.com/certificates/ih3zkzdfnn)
-- **Anthropic** — Claude Certified Developer – Foundations (`CCDV-F`)
+- **Code for control flow, LLMs for ambiguity:** Keep routing, schema checks (`Pydantic`), and retry caps deterministic; reserve model calls for genuine reasoning.
+- **State over prompt sprawl:** Model multi-step workflows as explicit cyclic graphs with typed state reducers and bounded retries.
+- **Credentials:** `LangChain` ([Introduction to LangGraph – Python](https://academy.langchain.com/certificates/ih3zkzdfnn)) · `Anthropic` (Claude Certified Developer – Foundations)
 - **Core Stack:** `Python` · `LangGraph` · `LangChain` · `FastAPI` · `Pydantic` · `PostgreSQL` · `MongoDB` · `Docker`
 
 *Learn → Experiment → Build → Break → Debug → Measure → Share.*
