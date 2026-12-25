@@ -22,7 +22,7 @@ Focused on deterministic control flow, strict schema validation (**Pydantic**), 
 
 - **Code for control flow, LLMs for ambiguity:** Keep routing, schema checks (`Pydantic`), and retry caps deterministic; reserve model calls for genuine reasoning.
 - **State over prompt sprawl:** Model multi-step workflows as explicit cyclic graphs with typed state reducers and bounded retries.
-- **Credentials:** `LangChain` ([Introduction to LangGraph – Python](https://academy.langchain.com/certificates/ih3zkzdfnn)) · `Anthropic` (Claude Certified Developer – Foundations)
+- **Credentials:** `LangChain` ([Introduction to LangGraph – Python](https://academy.langchain.com/certificates/ih3zkzdfnn)) · `Anthropic` ([Claude Certified Developer – Foundations](https://www.credly.com/badges/1632e6c0-9278-40ea-af38-192499255f37/public_url)) · `365 Data Science` ([Build Chat Applications with OpenAI & LangChain](https://learn.365datascience.com/c/e5828d70db))
 - **Core Stack:** `Python` · `LangGraph` · `LangChain` · `FastAPI` · `Pydantic` · `PostgreSQL` · `MongoDB` · `Docker`
 
 *Learn → Experiment → Build → Break → Debug → Measure → Share.*
